@@ -1,4 +1,4 @@
-翻墙工具
+欢迎来到翻墙部落！
 
 电脑版：  自由门 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  无界浏览 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
