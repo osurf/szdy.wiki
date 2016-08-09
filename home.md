@@ -15,6 +15,6 @@
 [提交网址1](http://t.cn/RGdiI4D)   [提交网址2](http://url.cn/28bWD07)  [提交网址3](http://url.cn/28le7Vs)   [提交网址4](http://t.cn/Rqz22RT) 
 
 
-了解法轮功真相，闻道、得法、修炼，万古机缘一瞬间。
+了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。
 
 [点击访问](http://dafa.1x.net) [备用1](http://li.1x.de) [备用2](http://66.3d.lc) [备用3](http://fa.x9.eu)
