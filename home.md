@@ -20,6 +20,10 @@
 
 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
 
+网门安卓版 
+
+下载[网门安卓版](https://git.io/ogatea)
+
 ![](https://raw.githubusercontent.com/osurf/osurf/master/tu3.gif)
 
 **快退出共产党、共青团、少先队，选择美好未来，保平安！**
@@ -48,7 +52,7 @@
 
 **友好链接**
 
-[网门站群](https://github.com/ogate/ogate)
+[网门站群](https://github.com/ogate/ogate)   [网门安卓版](https://git.io/ogatea)
 
 
 -
