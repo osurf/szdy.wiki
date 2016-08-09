@@ -10,7 +10,6 @@
 
 **无界浏览** [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
-![](https://raw.githubusercontent.com/osurf/osurf/master/tu2.gif)
 
 安卓版：
 
