@@ -40,9 +40,7 @@
 [点击访问](http://dafa.1x.net) 
 
 [备用1](http://li.1x.de)
-
 [备用2](http://66.3d.lc) 
-
 [备用3](http://fa.x9.eu)
 
 
