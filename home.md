@@ -27,14 +27,20 @@
 进化论是邪说，是凭空的遐想，骂人是猿是兽，无神论是撒旦邪党散布的弥天大谎，骗人的鬼话，毁了人的归宿！撒旦邪党建立了红色政权，别叫欺世红魔害自己，听信谎言将随红魔淘汰解体。
 
 
-[提交网址1](http://t.cn/RGdiI4D)   [提交网址2](http://url.cn/28bWD07)  [提交网址3](http://url.cn/28le7Vs)   [提交网址4](http://t.cn/Rqz22RT) 
+[提交网址1](http://t.cn/RGdiI4D)  
+[提交网址2](http://url.cn/28bWD07)  
+[提交网址3](http://url.cn/28le7Vs)   
+[提交网址4](http://t.cn/Rqz22RT) 
 
 
 ![](https://raw.githubusercontent.com/osurf/osurf/master/tu4.gif)
 
 **了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。**
 
-[点击访问](http://dafa.1x.net) [备用1](http://li.1x.de) [备用2](http://66.3d.lc) [备用3](http://fa.x9.eu)
+[点击访问](http://dafa.1x.net) 
+[备用1](http://li.1x.de)
+[备用2](http://66.3d.lc) 
+[备用3](http://fa.x9.eu)
 
 
 
