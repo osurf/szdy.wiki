@@ -1,6 +1,6 @@
 翻墙工具
 
-电脑版：
+电脑版：  自由门 [点击下载最新版](https://github.com/osurf/osurf/blob/master/fg.rar?raw=true)  无界浏览 [点击下载最新版](https://github.com/osurf/osurf/blob/master/u.rar?raw=true)
 
 安卓版：
 
