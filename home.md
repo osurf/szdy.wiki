@@ -64,7 +64,7 @@
 
 **友好链接**
 
-[网门站群](https://github.com/ogate/ogate)   [网门安卓版](https://git.io/ogatea)  [动态网](https://github.com/bannedbook/fanqiang/wiki#to-dtw)  [无界网络](https://github.com/bannedbook/fanqiang/wiki#to-wjw)  [广传真相平台](https://github.com/bannedbook/fanqiang/wiki#gczxpt)
+[网门](https://github.com/ogate/ogate)    [动态网](https://github.com/bannedbook/fanqiang/wiki#to-dtw)  [无界网络](https://github.com/bannedbook/fanqiang/wiki#to-wjw)  [广传真相平台](https://github.com/bannedbook/fanqiang/wiki#gczxpt)
 
 
 -
