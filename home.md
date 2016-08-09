@@ -25,6 +25,7 @@
 下载地址[网门安卓版](https://git.io/ogatea)
 
 
+
 ![](https://raw.githubusercontent.com/osurf/osurf/master/tu3.gif)
 
 **快退出共产党、共青团、少先队，选择美好未来，保平安！**
