@@ -1,14 +1,22 @@
 # 欢迎来到翻墙部落！
 
-**最新翻墙软件下载**
 ![](https://raw.githubusercontent.com/osurf/osurf/master/tu1.gif)
+**最新翻墙软件下载**
 
-电脑版：  自由门 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  无界浏览 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
+
+电脑版：  
+
+**自由门** [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
+
+**无界浏览** [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
 ![](https://raw.githubusercontent.com/osurf/osurf/master/tu2.gif)
 
-安卓版：无界一点通是安卓版的翻墙软件, 让您看到没有被过滤的真实讯息。适用于安卓手机/安卓机顶盒等安卓平台。
+安卓版：
 
+**无界一点通**
+
+安卓版的翻墙软件, 让您看到没有被过滤的真实讯息。适用于安卓手机/安卓机顶盒等安卓平台。
 
 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
 
@@ -26,3 +34,9 @@
 **了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。**
 
 [点击访问](http://dafa.1x.net) [备用1](http://li.1x.de) [备用2](http://66.3d.lc) [备用3](http://fa.x9.eu)
+
+
+
+
+
+
