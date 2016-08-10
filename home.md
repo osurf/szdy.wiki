@@ -59,7 +59,7 @@
 
 九、来源与使命  十、封锁与反封锁
 
-九评共产党
+九评共产党 [在线播放](https://git.io/tv123)
 
 ![](https://raw.githubusercontent.com/osurf/up/master/tu4.gif)
 
