@@ -1,6 +1,6 @@
 # 欢迎来到翻墙部落！
 
-![](https://raw.githubusercontent.com/osurf/osurf/master/tu1.gif)
+![](https://raw.githubusercontent.com/osurf/up/master/tu1.gif)
 **最新翻墙软件下载**
 
 
@@ -25,7 +25,7 @@
 
 
 
-![](https://raw.githubusercontent.com/osurf/osurf/master/tu3.gif)
+![](https://raw.githubusercontent.com/osurf/up/master/tu3.gif)
 
 **快退出共产党、共青团、少先队，选择美好未来，保平安！**
 
@@ -38,7 +38,7 @@
 [提交网址4](http://t.cn/Rqz22RT) 
 
 
-![](https://raw.githubusercontent.com/osurf/osurf/master/tu4.gif)
+![](https://raw.githubusercontent.com/osurf/up/master/tu4.gif)
 
 **了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。**
 
