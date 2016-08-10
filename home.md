@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/osurf/up/master/tu2.gif)
+
 # 欢迎来到翻墙部落！
 
 打开天窗,听一听外面的声音
@@ -6,7 +8,14 @@
 
 网络畅游,看真实资讯!指归途,解灾难,稍纵即逝的良机!
 
-![](https://raw.githubusercontent.com/osurf/up/master/tu2.gif)
+**请记录收藏本网页网址 **
+
+请将当前页面网址放入您的浏览器收藏夹、书签栏等，下面的网址失效时，我们会及时在此页面更新
+
+收藏方法：电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏
+
+本页永久短网址：**https://git.io/osurf**
+
 **●最新翻墙软件下载**
 
 
