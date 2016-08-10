@@ -1,6 +1,6 @@
 # 欢迎来到翻墙部落！
 
-![](https://raw.githubusercontent.com/osurf/up/master/tu1.gif)
+![](https://raw.githubusercontent.com/osurf/up/master/tu2.gif)
 **最新翻墙软件下载**
 
 
