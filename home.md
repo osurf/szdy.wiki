@@ -30,12 +30,13 @@
 
 安卓版的翻墙软件, 让您看到没有被过滤的真实讯息。适用于安卓手机/安卓机顶盒等安卓平台。
 
-下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
+最新3.8版 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
 
 **网门安卓版** 
 
 下载地址[网门安卓版](https://git.io/ogatea)
 
+--------------------------------------------------------------------------
 
 
 ![](https://raw.githubusercontent.com/osurf/up/master/tu3.gif)
