@@ -22,9 +22,9 @@
 
 【电脑版翻墙软件】  
 
-**自由门** [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
+**自由门** 06月27日发布 自由门7.59版 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
 
-**无界浏览** [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
+**无界浏览** 7月10日无界发布16.03版[点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
 **无界火狐扩展**  [点击下载最新版](https://web.opendrive.com/api/v1/download/file.json/ODlfMTgwOTE4Ml9WbWM2Nw?session_id=1472873577054103007&inline=0)
 
@@ -33,11 +33,9 @@
 
 【安卓版翻墙软件】
 
-**无界一点通**
+**无界一点通**安卓版的翻墙软件, 适用于安卓手机/安卓机顶盒等安卓平台。
 
-安卓版的翻墙软件, 让您看到没有被过滤的真实讯息。适用于安卓手机/安卓机顶盒等安卓平台。
-
-最新3.8版 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
+8月9日无界发布安卓版3.8 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk)
 
 **网门安卓版** 
 
