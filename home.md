@@ -13,7 +13,8 @@
 **请记录收藏本网页，里面的网址或软件失效时，我们会及时更新，欢迎广传！**
 
 【收藏方法】电脑访问可按Ctrl+D 键，手机访问请按手机收藏方法收藏
-![](https://github.com/osurf/up/blob/master/QR_1.jpg?raw=true)
+
+![](https://raw.githubusercontent.com/osurf/up/master/QR_1.jpg)
 ----------------------------------------------------------
 
 **●最新翻墙软件下载**
