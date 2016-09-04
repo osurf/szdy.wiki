@@ -7,6 +7,7 @@
 <P align=center><FONT size=6><A href="http://t.cn/Rc2BreW">>>>看动态网，晓天下事,点击直访！<<<</A></FONT></P>
 
 **本页永久网址**：**https://github.com/osurf/osurf** 欢迎广传！
+
 **本页永久短网址**：**https://git.io/osurf** 欢迎广传！
 
 **请记录收藏本网页网址，网址或软件失效时，我们会及时更新**
