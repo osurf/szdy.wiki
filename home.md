@@ -2,8 +2,7 @@
 
 # 欢迎来到翻墙部落！
 
-
-翻越红墙,看一看河蟹身后的世界,打开天窗,听一听外面的声音...<P ><A href="http://t.cn/Rc2BreW">>>>看动态网，晓天下事,点击直访！<<<</A></P>
+打开天窗,听一听外面的声音...<P ><A href="http://t.cn/RcUS2zf">>>>看动态网，晓天下事,点击直访！<<<</A></P>
 
 **本页固定网址**：**https://github.com/osurf/osurf** 
 
@@ -99,7 +98,7 @@
 
 **●了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。**
 
-[点击访问明慧网](http://t.cn/Rc2BDCg) 
+[点击访问明慧网](http://t.cn/RcUSUTi) 
 
 [备用1](http://li.1x.de)
 [备用2](http://66.3d.lc) 
@@ -110,7 +109,7 @@
 
 **●友好链接**
 
-[网门oGate](https://github.com/ogate/ogate)   | [动态网](http://t.cn/Rc2Brxb) | [无界网络](https://github.com/bannedbook/fanqiang/wiki#to-wjw) | [广传真相平台](https://github.com/bannedbook/fanqiang/wiki#gczxpt)
+[网门oGate](https://github.com/ogate/ogate)   | [动态网](http://t.cn/RcUSGHY) | [无界网络](https://github.com/bannedbook/fanqiang/wiki#to-wjw) | [广传真相平台](https://github.com/bannedbook/fanqiang/wiki#gczxpt)| [大纪元新闻网](http://t.cn/RcUSt3p)
 
 
 -
