@@ -111,5 +111,6 @@
 
 [网门oGate](https://github.com/ogate/ogate)   | [动态网](http://t.cn/Rc53ysm) | [无界网络](https://github.com/bannedbook/fanqiang/wiki#to-wjw) | [广传真相平台](https://github.com/bannedbook/fanqiang/wiki#gczxpt)| [大纪元新闻网](http://t.cn/Rc53bJ2)
 
+QQ或360浏览器流氓拦截请放行。
 
 -
