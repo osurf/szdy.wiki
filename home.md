@@ -2,7 +2,7 @@
 
 # 欢迎来到翻墙部落！
 
-打开天窗,听一听外面的声音...<A href="http://t.cn/RKf55jB">一分钟了解真相！(图片版)</A> | <A href="https://github.com/oGate2/oGate/blob/master/README.md">网门</A>
+打开天窗,听一听外面的声音...<A href="https://raw.githubusercontent.com/osurf/osurf/master/03.JPG">一分钟了解真相！(图片版)</A> | <A href="https://github.com/oGate2/oGate/blob/master/README.md">网门</A>
 
 **本页固定短网址**：**https://git.io/osurf** 
 
@@ -10,8 +10,12 @@
 **微信里直接点击打不开，请先点击右上角三个点，选择在浏览器中打开**
 
 ![](https://raw.githubusercontent.com/osurf/up/master/QR_1.jpg)
-
 ----------------------------------------------------------------------
+** 《共产主义的终极目的（中国篇）》** [点击下载TXT版](https://raw.githubusercontent.com/osurf/osurf/master/gczydzjmd.zip) 
+ 
+ 本着对神造生命的无比珍视，本着对人类的深切关怀，向世人系统分析和揭示“共产邪灵”通过破坏文化、败坏道德而毁灭人类的天大阴谋。
+ 
+ ----------------------------------------------------------------------
 
 **●最新翻墙软件下载**
 
@@ -20,9 +24,9 @@
 
 **自由门** 自由门7.61版（5月12日) [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
 
-**无界浏览** 7月10日无界发布16.03版[点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
+**无界浏览** 2017-11月12日无界发布17.04[点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
-**无界火狐扩展**  [点击下载最新版](https://web.opendrive.com/api/v1/download/file.json/ODlfMTgwOTE4Ml9WbWM2Nw?session_id=1472873577054103007&inline=0)
+**无界火狐扩展**  2017-11-01 更新 [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u1703.xpi)
 
 浏览器下载后用鼠标拉到火狐浏览器，点击“安装”。安装后，点击火狐右上角的无界图标，点击开关即可开启或关闭。 连接成功后，无界图标变成彩色。支持Windows, Mac, Linux, 32/64
 
@@ -32,7 +36,7 @@
 
 【★推荐★】**无界一点通**安卓版的翻墙软件, 适用于安卓手机/安卓机顶盒等安卓平台。
 
-4月15日无界发布安卓版4.0 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk?1234)
+10月18日无界发布安卓版4.1 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk?1234)
 
 **新唐人安卓版 iNTD TV**  [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/iNTD_TV.apk)
 
@@ -69,7 +73,7 @@
 **绝处逢生** [点击下载](https://raw.githubusercontent.com/osurf/osurf/master/ebook_jcfs.zip)
 
 **●经典视频下载**（高速）
-
+【中国古典舞技巧表演】 MP4高清视频 -->  [下载](https://od.lk/d/OTFfNTI3Mzc1OV8/%E4%B8%AD%E5%9C%8B%E5%8F%A4%E5%85%B8%E8%88%9E%E6%8A%80%E5%B7%A7%E8%A1%A8%E6%BC%94.mp4) 
 【伪火-天安门自焚真相】[点击下载](https://web.opendrive.com/api/v1/download/file.json/NTlfMTI2MDMyMV92YnMwaw?session_id=1472013790229112002&inline=0&2016)【古今奇观-藏字石】 [高速下载](https://web.opendrive.com/api/v1/download/file.json/NTlfMTI2MDMyMF9wRmtPWA?session_id=1472013790229112002&inline=0&2016) 【64天安门事件】 [高速下载](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg4MF9wVXZ5ZA?session_id=1472012527698604009&inline=0&2016) 
 
 【朝鲜战争始末】[下载视频](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg4Ml9DVUM3ZQ?session_id=1472012527698604009&inline=0&2016)  【江泽民卖国】[高速下载](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg3OF9STjNuaw?session_id=1472012527698604009&inline=0&2016)
@@ -77,29 +81,7 @@
 
 【纪录片：我们告诉未来 】 [高速下载](https://mega.nz/#F!ctwFTTaQ!kz9NNpS6-4MnyaCx6AzpfA)
 
-一、气功铺路| 二、大法开传|三、破迷与正心 |四、从常人到修炼人 | 五、山雨欲来
-
- 六、在魔难中| 七、艰难岁月 | 八、真相与人心|九、来源与使命|十、封锁与反封锁
-
 【九评共产党】 [在线播放](https://git.io/tv123) [高速下载](https://mega.nz/#F!Z94yBTbb!CV0DrfTCPTQr9P2NYR_row)
-
-九评之一：评共产党是什么
-
-九评之二：评中国共产党是怎样起家的
-
-九评之三：评中国共产党的暴政 
-   
-九评之四：评共产党是反宇宙的力量
-
-九评之五：评江泽民与中共相互利用迫害法轮功
-
-九评之六：评中国共产党破坏民族文化
-
-九评之七：评中国共产党的杀人历史
-
-九评之八：评中国共产党的邪教本质
-
-九评之九：评中国共产党的流氓本性
 
 【绝处逢生】
 
@@ -115,7 +97,7 @@
 
 **●了解法轮功（法轮大法）真相，闻道、得法、修炼，万古机缘一瞬间。**
 
-[点击访问明慧网](http://t.cn/Ri80wPK) 
+[点击访问明慧网](http://t.cn/Ri80wPK)  建议使用翻墙软件访问！
 
 [备用](http://99.d.gp)
 
@@ -129,7 +111,6 @@
 QQ或360浏览器流氓拦截请放行。
 
 -
-
 
 -----------------------------------------------------------
 反馈：lili.9583@gmail.com
