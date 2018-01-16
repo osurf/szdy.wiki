@@ -2,16 +2,16 @@
 
 # 欢迎来到翻墙部落！
 
-打开天窗,听一听外面的声音...<A href="https://raw.githubusercontent.com/osurf/osurf/master/03.JPG">一分钟了解真相！(图片版)</A> | <A href="https://github.com/oGate2/oGate/blob/master/README.md">网门</A>
+打开天窗,听一听外面的声音...<A href="https://raw.githubusercontent.com/osurf/up/master/03.JPG">一分钟了解真相！(图片版)</A> | <A href="https://github.com/oGate2/oGate/blob/master/README.md">网门</A>
 
-**本页固定短网址**：**https://git.io/osurf** 
+**本页固定短网址**：**https://git.io/osurf**  推荐使用ie，火狐，chrome等非国产浏览器访问！
 
 **请记录收藏本网页，里面的网址或软件失效时，我们会及时更新，欢迎广传！**
-**微信里直接点击打不开，请先点击右上角三个点，选择在浏览器中打开**
 
-![](https://raw.githubusercontent.com/osurf/up/master/QR_1.jpg)
 ----------------------------------------------------------------------
-** 《共产主义的终极目的（中国篇）》** [点击下载TXT版](https://raw.githubusercontent.com/osurf/osurf/master/gczydzjmd.zip) 
+![](https://raw.githubusercontent.com/osurf/up/master/Web-Banner.jpg)
+
+《共产主义的终极目的（中国篇）》  [下载TXT版](https://raw.githubusercontent.com/osurf/osurf/master/gczydzjmd.zip)  ||  [PDF阅读&打印版下载](https://raw.githubusercontent.com/osurf/osurf/master/jpn-s.pdf) ||[MP3音频下载](https://od.lk/f/OTJfNDI2NzA4OF8) 
  
  本着对神造生命的无比珍视，本着对人类的深切关怀，向世人系统分析和揭示“共产邪灵”通过破坏文化、败坏道德而毁灭人类的天大阴谋。
  
@@ -22,7 +22,7 @@
 
 【电脑版翻墙软件】  看动态网，晓天下事！
 
-**自由门** 自由门7.61版（5月12日) [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
+**自由门** 自由门7.64版（2018.1月9日) [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/fg.rar)  
 
 **无界浏览** 2017-11月12日无界发布17.04[点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/u.rar)
 
@@ -36,17 +36,14 @@
 
 【★推荐★】**无界一点通**安卓版的翻墙软件, 适用于安卓手机/安卓机顶盒等安卓平台。
 
-10月18日无界发布安卓版4.1 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk?1234)
+11月23日无界发布安卓版4.1 下载地址 [无界一点通下载](https://raw.githubusercontent.com/osurf/osurf/master/um.apk?1231234)
 
 **新唐人安卓版 iNTD TV**  [点击下载最新版](https://raw.githubusercontent.com/osurf/osurf/master/iNTD_TV.apk)
 
-**网门安卓版** 
+**网门安卓版**  下载地址[网门安卓版](https://git.io/ogatea2)
 
-下载地址[网门安卓版](https://git.io/ogatea2)
+**神州正道安卓版**  下载地址[神州正道安卓版](https://git.io/vQjqe) 看视频速度很快的。
 
-**神州正道安卓版**  看视频速度很快的。
-
-下载地址[神州正道安卓版](https://git.io/vQjqe)
 ------------------------------------------------------------
 
 
@@ -60,7 +57,7 @@
 
 [提交网址1](http://t.cn/RIVviIP) 
 
-[提交网址2](http://t.cn/RKAUsP8) 
+[提交网址2](http://t.cn/RTTyn0k) 
 
 
 ---------------------------------------------------------
@@ -73,11 +70,13 @@
 **绝处逢生** [点击下载](https://raw.githubusercontent.com/osurf/osurf/master/ebook_jcfs.zip)
 
 **●经典视频下载**（高速）
-【中国古典舞技巧表演】 MP4高清视频 -->  [下载](https://od.lk/d/OTFfNTI3Mzc1OV8/%E4%B8%AD%E5%9C%8B%E5%8F%A4%E5%85%B8%E8%88%9E%E6%8A%80%E5%B7%A7%E8%A1%A8%E6%BC%94.mp4) 
-【伪火-天安门自焚真相】[点击下载](https://web.opendrive.com/api/v1/download/file.json/NTlfMTI2MDMyMV92YnMwaw?session_id=1472013790229112002&inline=0&2016)【古今奇观-藏字石】 [高速下载](https://web.opendrive.com/api/v1/download/file.json/NTlfMTI2MDMyMF9wRmtPWA?session_id=1472013790229112002&inline=0&2016) 【64天安门事件】 [高速下载](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg4MF9wVXZ5ZA?session_id=1472012527698604009&inline=0&2016) 
 
-【朝鲜战争始末】[下载视频](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg4Ml9DVUM3ZQ?session_id=1472012527698604009&inline=0&2016)  【江泽民卖国】[高速下载](https://web.opendrive.com/api/v1/download/file.json/NThfMTYxMTg3OF9STjNuaw?session_id=1472012527698604009&inline=0&2016)
-【地主刘文彩真相 】[下载视频](https://web.opendrive.com/api/v1/download/file.json/NTlfMTI2MDMyMl84SzFUUw?session_id=1472013790229112002&inline=0&2016)
+【中国古典舞技巧表演】 MP4高清视频 -->  [下载](https://od.lk/d/OTFfNTI3Mzc1OV8/%E4%B8%AD%E5%9C%8B%E5%8F%A4%E5%85%B8%E8%88%9E%E6%8A%80%E5%B7%A7%E8%A1%A8%E6%BC%94.mp4) 
+
+【伪火-天安门自焚真相】[点击下载](https://raw.githubusercontent.com/osurf/up/master/wh.3gp)【古今奇观-藏字石】 [高速下载](https://raw.githubusercontent.com/osurf/up/master/stone.3gp) 【64天安门事件】 [高速下载](https://raw.githubusercontent.com/osurf/up/master/6-4.3gp) 
+
+【朝鲜战争始末】[下载视频](https://raw.githubusercontent.com/osurf/up/master/koreawar.3gp)  【江泽民卖国】[高速下载](https://raw.githubusercontent.com/osurf/up/master/maiguo.3gp)
+【地主刘文彩真相 】[下载视频](https://raw.githubusercontent.com/osurf/up/master/liuwencai.3gp) 【大跃进真相 】[下载视频](https://raw.githubusercontent.com/osurf/up/master/DaYueJin.3gp)
 
 【纪录片：我们告诉未来 】 [高速下载](https://mega.nz/#F!ctwFTTaQ!kz9NNpS6-4MnyaCx6AzpfA)
 
